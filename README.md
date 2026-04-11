@@ -1,8 +1,17 @@
 # Hi, I'm Prathamesh Jadhav
 
-I'm a Python developer focused on building practical software in machine learning, anomaly detection, automation, and DevOps-oriented workflows.
+Python developer building practical projects in machine learning, anomaly detection, automation, and DevOps-oriented workflows.
 
-I enjoy turning ideas into clean, usable projects and learning by building systems that solve real engineering problems.
+I enjoy turning ideas into clean, usable software and learning by solving real engineering problems.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jadhav-prathamesh&show_icons=true&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jadhav-prathamesh&layout=compact&hide_border=true)
 
 ## About Me
 
@@ -10,6 +19,14 @@ I enjoy turning ideas into clean, usable projects and learning by building syste
 - Interested in monitoring, reliability, and automation
 - Exploring better deployment and developer workflow practices
 - Always learning and improving through real-world implementation
+
+## Core Strengths
+
+- Python scripting and application development
+- Machine learning experimentation and practical ML workflows
+- Log analysis, anomaly detection, and monitoring-oriented tooling
+- Frontend basics with HTML, CSS, and JavaScript
+- Git and GitHub based project collaboration
 
 ## Featured Projects
 
@@ -30,6 +47,10 @@ A repository focused on understanding the foundations of deploying machine learn
 
 **Tech:** Python, machine learning, deployment concepts  
 **Repo:** [deploying-machine-learning-models](https://github.com/jadhav-prathamesh/deploying-machine-learning-models)
+
+## Profile Focus
+
+I’m building a portfolio around practical Python projects, ML system fundamentals, and tools that improve visibility, reliability, and workflow efficiency.
 
 ## Tech Stack
 
