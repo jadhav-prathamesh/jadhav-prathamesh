@@ -1,4 +1,4 @@
-# Hi, I'm Prathamesh Jadhav
+﻿# Hi, I'm Prathamesh Jadhav
 
 Python developer building practical projects in machine learning, anomaly detection, automation, and DevOps-oriented workflows.
 
@@ -10,8 +10,11 @@ I enjoy turning ideas into clean, usable software and learning by solving real e
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jadhav-prathamesh&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jadhav-prathamesh&layout=compact&hide_border=true)
+## Quick Snapshot
+
+- Focused on Python, machine learning, automation, and DevOps-oriented tooling
+- Building practical projects with clear documentation and hands-on implementation
+- Growing a portfolio around reliability, monitoring, and real-world engineering workflows
 
 ## About Me
 
@@ -50,7 +53,7 @@ A repository focused on understanding the foundations of deploying machine learn
 
 ## Profile Focus
 
-I’m building a portfolio around practical Python projects, ML system fundamentals, and tools that improve visibility, reliability, and workflow efficiency.
+I'm building a portfolio around practical Python projects, ML system fundamentals, and tools that improve visibility, reliability, and workflow efficiency.
 
 ## Tech Stack
 
