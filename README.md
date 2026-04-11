@@ -4,15 +4,17 @@ Python developer building practical projects in machine learning, anomaly detect
 
 I enjoy turning ideas into clean, usable software and learning by solving real engineering problems.
 
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0A66C2?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-111827?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-FF6B35?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## Quick Snapshot
 
-- Focused on Python, machine learning, automation, and DevOps-oriented tooling
+- Focused on Python, machine learning, AI, generative AI, Linux, and DevOps-oriented tooling
 - Building practical projects with clear documentation and hands-on implementation
 - Growing a portfolio around reliability, monitoring, and real-world engineering workflows
 
@@ -27,9 +29,9 @@ I enjoy turning ideas into clean, usable software and learning by solving real e
 
 - Python scripting and application development
 - Machine learning experimentation and practical ML workflows
+- AI and generative AI learning with practical project applications
 - Log analysis, anomaly detection, and monitoring-oriented tooling
-- Frontend basics with HTML, CSS, and JavaScript
-- Git and GitHub based project collaboration
+- Linux-based workflows, Git, and GitHub collaboration
 
 ## Featured Projects
 
@@ -57,7 +59,7 @@ I'm building a portfolio around practical Python projects, ML system fundamental
 
 ## Tech Stack
 
-`Python` `JavaScript` `scikit-learn` `HTML` `CSS` `Git` `GitHub`
+`Machine Learning` `AI` `Generative AI` `Python` `Git` `GitHub` `Linux`
 
 ## Current Focus
 
