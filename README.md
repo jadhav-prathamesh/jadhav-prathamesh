@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&height=60&lines=Prathamesh+Jadhav;DevOps+%26+ML+Engineer;Building+Reliable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&height=60&lines=Prathamesh+Jadhav;AI+%26+ML+Engineer;Building+Reliable+Systems" alt="Typing SVG" />
   
   <p>
     <em>Turning production chaos into automated, observable, self-healing systems</em>
