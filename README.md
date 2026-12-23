@@ -48,6 +48,7 @@ I'm a **DevOps & ML Engineer** passionate about building automation systems that
 | Project | Description | Stack | Stars |
 |---------|-------------|-------|-------|
 | 🛡️ **[Aegis](https://github.com/jadhav-prathamesh/aegis-incident-response)** | Multi-Agent AI Incident Response Platform — automated production incident management with LLM-driven orchestration | Python, FastAPI, LangGraph, ChromaDB, PostgreSQL, Docker, Prometheus | ⭐ Featured |
+| 📈 **[Influencer Sales Predictor](https://github.com/jadhav-prathamesh/Influencer_campaign_sale_prediction)** · [Live demo](https://influencer-campaign-sales.streamlit.app) | Predicts product unit sales from messy influencer campaign data with a reusable cleaning and Ridge regression pipeline | Python, pandas, scikit-learn, Streamlit | ⭐ New |
 | 🔍 **[Anomaly Detector](https://github.com/jadhav-prathamesh/anomaly_detector)** | Lightweight unsupervised anomaly detection for operational logs using Isolation Forest | Python, scikit-learn, CLI + streaming | ⭐ New |
 | 🛠️ **[Incident Analyzer](https://github.com/jadhav-prathamesh/New-Projects)** | Rule-based log analysis tool for rapid incident triage — zero dependencies, CLI + Web UI | Python, FastAPI, file-based storage | ⭐ New |
 | 🎮 **[Snake Game + ML Notebooks](https://github.com/jadhav-prathamesh/Project)** | Classic Snake game + ML/DL notebooks covering regression, classification, NLP, and computer vision | HTML/CSS/JS, Python, Jupyter | ⭐ New |
