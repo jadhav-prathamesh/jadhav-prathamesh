@@ -1,23 +1,34 @@
 ﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=180&section=header&text=Prathamesh%20Jadhav&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%2C%20ML%20%26%20DevOps%20Engineer%20%C2%B7%20Tested%20Pipelines%20%C2%B7%20Observable%20Systems&descSize=14&descColor=cffafe&descAlignY=63" width="100%" alt="Prathamesh Jadhav Banner"/>
+<img src="assets/banner.svg" width="100%" alt="Prathamesh Jadhav Banner"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathmesh--jadhav)
-[![Email](https://img.shields.io/badge/Email-3B82F6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jadhavprathmesh042@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jadhav-prathamesh)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&height=52&lines=Prathamesh+Jadhav;AI+%26+ML+Engineer;Building+Reliable%2C+Tested+Systems" alt="Typing SVG"/>
 
-<br/>
+<p>
+  <em>Turning raw operational chaos into tested, observable, reproducible systems</em>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1E3A5F?style=flat-square&logo=langchain&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p>
+  <a href="https://www.linkedin.com/in/prathmesh--jadhav"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:jadhavprathmesh042@gmail.com"><img src="https://img.shields.io/badge/Email-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/jadhav-prathamesh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/LangGraph-1E3A5F?style=flat&logo=langchain&logoColor=white" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
 
 </div>
 
@@ -25,13 +36,14 @@
 
 ## 👨‍💻 About Me
 
-I build **tested, well-documented Python, ML, and DevOps tools** — from leakage-free machine learning pipelines and interactive dashboards to rule-based and multi-agent incident triage systems.
+I'm an **AI, ML & DevOps Engineer** focused on shipping software that is **tested in CI, clearly documented, and observable**. Across my portfolio I build at the intersection of:
 
-| Focus Area | What I Build |
+| Domain | Focus |
 | :--- | :--- |
-| 🤖 **Applied ML & Analytics** | End-to-end scikit-learn pipelines, CV benchmarking, calibrated uncertainty bands, SQL/RFM/cohort analytics |
-| 🛡️ **SRE & Incident Triage** | Zero-dependency log analyzers, Isolation Forest anomaly detection, and multi-agent LangGraph workflows |
-| ⚙️ **Engineering & DevOps** | Automated `pytest` / `node:test` CI via GitHub Actions, Dockerfiles, clear documentation, and static/Streamlit deployments |
+| 🛡️ **SRE & Incident Response** | Multi-agent LangGraph workflows with approval gates, rule-based log triage, and Isolation Forest anomaly detection |
+| 🤖 **Applied ML & Analytics** | Leakage-free scikit-learn pipelines, TimeSeriesSplit CV, RFM/cohort warehousing, and calibrated prediction intervals |
+| ☁️ **DevOps & Automation** | GitHub Actions CI, Dockerfiles, contract testing (`pytest` & `node:test`), and live Streamlit / GitHub Pages deployments |
+| 🐍 **Systems Engineering** | Clean Python packaging (`pyproject.toml`), structured logging, stdlib zero-dependency CLIs, and defensive input validation |
 
 ---
 
@@ -40,7 +52,7 @@ I build **tested, well-documented Python, ML, and DevOps tools** — from leakag
 | Project | What it does | Stack | Tests / CI | Live Demo |
 | :--- | :--- | :--- | :---: | :---: |
 | 🛡️ **[Aegis](https://github.com/jadhav-prathamesh/aegis-incident-response)** | 5-agent incident response platform (Orchestrator, Planner, Executor, Observer, Validator) with approval gates & dry-run defaults | Python, FastAPI, LangGraph, ChromaDB, Postgres, Redis, Streamlit, Docker | [![CI](https://github.com/jadhav-prathamesh/aegis-incident-response/actions/workflows/ci.yml/badge.svg)](https://github.com/jadhav-prathamesh/aegis-incident-response/actions) *(93 tests)* | Docker Compose |
-| 📈 **[Influencer Sales Predictor](https://github.com/jadhav-prathamesh/Influencer_campaign_sale_prediction)** | Messy-CSV cleaning + tuned Ridge regression pipeline with 9-model benchmark, exact linear breakdown & 68%/90% bands | Python, pandas, scikit-learn, Altair, Streamlit, Docker | [![CI](https://github.com/jadhav-prathamesh/Influencer_campaign_sale_prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/jadhav-prathamesh/Influencer_campaign_sale_prediction/actions) *(36 tests, 99% `src/`)* | [Streamlit App](https://influencer-campaign-sales.streamlit.app) |
+| 📈 **[Influencer Sales Predictor](https://github.com/jadhav-prathamesh/Influencer_campaign_sale_prediction)** | Messy-CSV cleaning + tuned Ridge pipeline with 9-model benchmark, exact linear breakdown & 68%/90% uncertainty bands | Python, pandas, scikit-learn, Altair, Streamlit, Docker | [![CI](https://github.com/jadhav-prathamesh/Influencer_campaign_sale_prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/jadhav-prathamesh/Influencer_campaign_sale_prediction/actions) *(36 tests, 99% `src/`)* | [Streamlit App](https://influencer-campaign-sales.streamlit.app) |
 | 📊 **[EDA & ML Projects](https://github.com/jadhav-prathamesh/EDA-and-ML-Projects)** | E-commerce analytics pipeline (`01_prepare` → SQLite star schema → SQL → RFM → cohort → Plotly HTML) + EDA notebook | Python, SQLite, pandas, Plotly, pytest, GitHub Pages | [![CI](https://github.com/jadhav-prathamesh/EDA-and-ML-Projects/actions/workflows/ci.yml/badge.svg)](https://github.com/jadhav-prathamesh/EDA-and-ML-Projects/actions) *(10 tests)* | [Live Dashboard](https://jadhav-prathamesh.github.io/EDA-and-ML-Projects/) |
 | 📉 **[IPO Advisor](https://github.com/jadhav-prathamesh/ipo-advisor)** | Explainable IPO decision-support system combining GMP, subscription momentum, SEBI `1/N` allotment odds & TimeSeriesSplit ML | Python, Streamlit, XGBoost, scikit-learn, SQLite, Playwright | [![CI](https://github.com/jadhav-prathamesh/ipo-advisor/actions/workflows/ci.yml/badge.svg)](https://github.com/jadhav-prathamesh/ipo-advisor/actions) *(63 offline)* | Streamlit / Docker |
 | 🔍 **[Anomaly Detector](https://github.com/jadhav-prathamesh/anomaly_detector)** | Unsupervised Isolation Forest CLI for CSV & raw operational logs (incl. OpenStack/Hadoop) with chunked streaming mode | Python, scikit-learn, NumPy, Docker | [![CI](https://github.com/jadhav-prathamesh/anomaly_detector/actions/workflows/ci.yml/badge.svg)](https://github.com/jadhav-prathamesh/anomaly_detector/actions) *(8 tests)* | CLI |
@@ -51,7 +63,7 @@ I build **tested, well-documented Python, ML, and DevOps tools** — from leakag
 
 ---
 
-## 🗺️ Portfolio Map
+## 🗺️ Portfolio Map & Engineering Journey
 
 ```mermaid
 flowchart LR
@@ -81,11 +93,32 @@ flowchart LR
     T3 --> D3["NeetCode (12 problems)"]:::repo
 ```
 
+```mermaid
+timeline
+    title Engineering Growth Path
+    Python Foundations : Scripting, Automation, DSA
+    ML Engineering : scikit-learn Pipelines, TimeSeriesSplit, Isolation Forest
+    Data & Dashboards : SQLite Warehousing, RFM/Cohorts, Streamlit & Plotly
+    DevOps & SRE : GitHub Actions CI, Docker, Log Triage & Testing
+    AI Systems : LangGraph Multi-Agent Orchestration & Guard Rails
+```
+
+---
+
+## 📈 Portfolio Checklist
+
+- [x] **Multi-Agent Incident Response (`Aegis`)** — 5 agents, FastAPI + Streamlit, 93 tests & CI green
+- [x] **Leakage-Free ML App (`Influencer Sales`)** — 36 tests, 99% `src/` coverage, deployed on Streamlit Cloud
+- [x] **E-Commerce Analytics (`EDA-and-ML-Projects`)** — SQLite warehouse, 10 contract tests, live on GitHub Pages
+- [x] **Log Triage & Anomaly Tools (`New-Projects`, `anomaly_detector`)** — 16 tests combined, Dockerfiles, CI green
+- [x] **Interactive Snake Game (`Project`)** — pure JS logic + 7 `node:test` tests, live on GitHub Pages
+- [ ] **Expand historical dataset & live Streamlit hosting for `ipo-advisor`**
+
 ---
 
 ## 📫 Let's Connect
 
-| Channel | Link |
+| Channel | Where to find me |
 | :--- | :--- |
 | 💼 **LinkedIn** | [linkedin.com/in/prathmesh--jadhav](https://www.linkedin.com/in/prathmesh--jadhav) |
 | 📧 **Email** | [jadhavprathmesh042@gmail.com](mailto:jadhavprathmesh042@gmail.com) |
@@ -93,6 +126,8 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=85&section=footer" width="100%" alt="Footer Wave"/>
+**"Reliability isn't a feature — it's a culture."**
+
+<sub>⚡ Always testing. Always documenting. Always shipping.</sub>
 
 </div>
